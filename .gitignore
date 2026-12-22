@@ -1,0 +1,14 @@
+# Only include reviewed source files by default
+/*
+!/.gitignore
+!/Workflow.md
+!/DETECT_COPY_RGB.py
+!/annotation_to_data.py
+!/detect_and_crop.py
+!/main.py
+!/model_architecture.py
+!/plot_h_and_w.py
+!/test.py
+!/test2.py
+!/test_crop.py
+!/training_kernel.ipynb
